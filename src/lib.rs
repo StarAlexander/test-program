@@ -1,10 +1,10 @@
-use std::cmp::max;
+use std::cmp::min;
 
-pub fn find_max<T>(arr: &[T]) -> &T
+pub fn find_min<T>(arr: &[T]) -> &T
     where T: PartialEq + Ord {
         let mut m = &arr[0];
         for i in 1..arr.len() {
-            m = max(m, &arr[i]);
+            m = min(m, &arr[i]);
         }
         m
 
@@ -16,7 +16,7 @@ mod tests {
 
     #[test]
     fn it_works() {
-        let result = find_max(&[1,2,3,4,5,6]);
+        let result = find_min(&[1,2,3,4,5,6]);
         assert_eq!(*result, 6);
     }
 }
