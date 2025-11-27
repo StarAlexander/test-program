@@ -1,6 +1,6 @@
 use std::{io, process::exit};
 
-use test_project::find_min;
+use test_project::find_max;
 
 
 fn main() {
@@ -29,5 +29,5 @@ fn main() {
     }
 
     let arr = v.as_slice();
-    println!("The min element is: {}",find_min(arr));
+    println!("The max element is: {}",find_max(arr));
 }
